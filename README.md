@@ -1,16 +1,294 @@
 # Страницы городов expert-deco.ru
 
-Копии страниц на 29 декабря 2026 года. Формы, счётчики и чат отключены.
+Все 286 страниц. У десяти образцов есть копии на 29 декабря 2026 года, формы, счётчики и чат в них отключены. Остальные ссылки ведут на сайт.
 
 [Схема вложенности](https://takedown-desing.github.io/expert-deco-prototype/)
 
-- [Регионы](https://takedown-desing.github.io/expert-deco-prototype/regions/) `/regions/`
-  - [Дедовск](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/) `/dedovsk/`
-    - [Декоративная штукатурка в Дедовске](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/dekorativnaya-shtukaturka/) `/dedovsk/dekorativnaya-shtukaturka/`
-    - [Венецианская штукатурка в Дедовске](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/venecianskaya-shtukaturka/) `/dedovsk/venecianskaya-shtukaturka/`
-  - [Санкт-Петербург](https://takedown-desing.github.io/expert-deco-prototype/spb/) `/spb/`
-    - [Декоративные штукатурки в Петербурге](https://takedown-desing.github.io/expert-deco-prototype/spb/dekorativnye-shtukaturki/) `/spb/dekorativnye-shtukaturki/`
-    - [Венецианская штукатурка в Петербурге](https://takedown-desing.github.io/expert-deco-prototype/spb/venecianskaya-shtukaturka/) `/spb/venecianskaya-shtukaturka/`
-    - [Микроцемент в Петербурге](https://takedown-desing.github.io/expert-deco-prototype/spb/mikrotsement/) `/spb/mikrotsement/`
-    - [Прайс-лист на нанесение](https://takedown-desing.github.io/expert-deco-prototype/spb/prays-list-nanesenie/) `/spb/prays-list-nanesenie/`
-    - [Всеволожск](https://takedown-desing.github.io/expert-deco-prototype/spb/vsevolozhsk/) `/spb/vsevolozhsk/`
+- [Регионы](https://takedown-desing.github.io/expert-deco-prototype/regions/) `/regions/` (копия)
+  - [Санкт-Петербург](https://takedown-desing.github.io/expert-deco-prototype/spb/) `/spb/` (копия)
+    - [Всеволожск](https://takedown-desing.github.io/expert-deco-prototype/spb/vsevolozhsk/) `/spb/vsevolozhsk/` (копия)
+    - [Бокситогорск](https://expert-deco.ru/spb/boksitogorsk/) `/spb/boksitogorsk/`
+    - [Волосово](https://expert-deco.ru/spb/volosovo/) `/spb/volosovo/`
+    - [Волхов](https://expert-deco.ru/spb/volhov/) `/spb/volhov/`
+    - [Выборг](https://expert-deco.ru/spb/vyborg/) `/spb/vyborg/`
+    - [Высоцк](https://expert-deco.ru/spb/vysock/) `/spb/vysock/`
+    - [Гатчина](https://expert-deco.ru/spb/gatchina/) `/spb/gatchina/`
+    - [Ивангород](https://expert-deco.ru/spb/ivangorod/) `/spb/ivangorod/`
+    - [Каменногорск](https://expert-deco.ru/spb/kamennogorsk/) `/spb/kamennogorsk/`
+    - [Кингисепп](https://expert-deco.ru/spb/kingisepp/) `/spb/kingisepp/`
+    - [Кириши](https://expert-deco.ru/spb/kirishi/) `/spb/kirishi/`
+    - [Кировск](https://expert-deco.ru/spb/kirovsk/) `/spb/kirovsk/`
+    - [Коммунар](https://expert-deco.ru/spb/kommunar/) `/spb/kommunar/`
+    - [Лодейное Поле](https://expert-deco.ru/spb/lodejnoe-pole/) `/spb/lodejnoe-pole/`
+    - [Луга](https://expert-deco.ru/spb/luga/) `/spb/luga/`
+    - [Любань](https://expert-deco.ru/spb/lyuban/) `/spb/lyuban/`
+    - [Никольское](https://expert-deco.ru/spb/nikolskoe/) `/spb/nikolskoe/`
+    - [Новая Ладога](https://expert-deco.ru/spb/novaya-ladoga/) `/spb/novaya-ladoga/`
+    - [Отрадное](https://expert-deco.ru/spb/otradnoe/) `/spb/otradnoe/`
+    - [Пикалёво](https://expert-deco.ru/spb/pikalevo/) `/spb/pikalevo/`
+    - [Подпорожье](https://expert-deco.ru/spb/podporozhe/) `/spb/podporozhe/`
+    - [Приморск](https://expert-deco.ru/spb/primorsk/) `/spb/primorsk/`
+    - [Приозерск](https://expert-deco.ru/spb/priozersk/) `/spb/priozersk/`
+    - [Светогорск](https://expert-deco.ru/spb/svetogorsk/) `/spb/svetogorsk/`
+    - [Сертолово](https://expert-deco.ru/spb/sertolovo/) `/spb/sertolovo/`
+    - [Сланцы](https://expert-deco.ru/spb/slantsy/) `/spb/slantsy/`
+    - [Сосновый Бор](https://expert-deco.ru/spb/sosnovyj-bor/) `/spb/sosnovyj-bor/`
+    - [Сясьстрой](https://expert-deco.ru/spb/syasstroj/) `/spb/syasstroj/`
+    - [Тихвин](https://expert-deco.ru/spb/tihvin/) `/spb/tihvin/`
+    - [Тосно](https://expert-deco.ru/spb/tosno/) `/spb/tosno/`
+    - [Шлиссельбург](https://expert-deco.ru/spb/shlisselburg/) `/spb/shlisselburg/`
+    - Общие услуги Петербурга и Ленобласти
+      - [Декоративные штукатурки](https://takedown-desing.github.io/expert-deco-prototype/spb/dekorativnye-shtukaturki/) `/spb/dekorativnye-shtukaturki/` (копия)
+      - [Венецианская штукатурка](https://takedown-desing.github.io/expert-deco-prototype/spb/venecianskaya-shtukaturka/) `/spb/venecianskaya-shtukaturka/` (копия)
+      - [Микроцемент](https://takedown-desing.github.io/expert-deco-prototype/spb/mikrotsement/) `/spb/mikrotsement/` (копия)
+      - [Прайс-лист на нанесение](https://takedown-desing.github.io/expert-deco-prototype/spb/prays-list-nanesenie/) `/spb/prays-list-nanesenie/` (копия)
+  - Подмосковье (страницы региона нет)
+    - [Дедовск](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/) `/dedovsk/` (копия)
+      - [Декоративная штукатурка](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/dekorativnaya-shtukaturka/) `/dedovsk/dekorativnaya-shtukaturka/` (копия)
+      - [Венецианская штукатурка](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/venecianskaya-shtukaturka/) `/dedovsk/venecianskaya-shtukaturka/` (копия)
+    - [Апрелевка](https://expert-deco.ru/aprelevka/) `/aprelevka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/aprelevka/dekorativnaya-shtukaturka/) `/aprelevka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/aprelevka/venecianskaya-shtukaturka/) `/aprelevka/venecianskaya-shtukaturka/`
+    - [Балашиха](https://expert-deco.ru/balashiha/) `/balashiha/`
+      - [Декоративная штукатурка](https://expert-deco.ru/balashiha/dekorativnaya-shtukaturka/) `/balashiha/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/balashiha/venecianskaya-shtukaturka/) `/balashiha/venecianskaya-shtukaturka/`
+    - [Большие Вязёмы](https://expert-deco.ru/bolshie-vyazyomy/) `/bolshie-vyazyomy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/bolshie-vyazyomy/dekorativnaya-shtukaturka/) `/bolshie-vyazyomy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/bolshie-vyazyomy/venecianskaya-shtukaturka/) `/bolshie-vyazyomy/venecianskaya-shtukaturka/`
+    - [Бронницы](https://expert-deco.ru/bronnitsy/) `/bronnitsy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/bronnitsy/dekorativnaya-shtukaturka/) `/bronnitsy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/bronnitsy/venecianskaya-shtukaturka/) `/bronnitsy/venecianskaya-shtukaturka/`
+    - [Быково](https://expert-deco.ru/bykovo/) `/bykovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/bykovo/dekorativnaya-shtukaturka/) `/bykovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/bykovo/venecianskaya-shtukaturka/) `/bykovo/venecianskaya-shtukaturka/`
+    - [Ватутинки](https://expert-deco.ru/vatutinki/) `/vatutinki/`
+      - [Декоративная штукатурка](https://expert-deco.ru/vatutinki/dekorativnaya-shtukaturka/) `/vatutinki/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/vatutinki/venecianskaya-shtukaturka/) `/vatutinki/venecianskaya-shtukaturka/`
+    - [Верея](https://expert-deco.ru/vereya/) `/vereya/`
+      - [Декоративная штукатурка](https://expert-deco.ru/vereya/dekorativnaya-shtukaturka/) `/vereya/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/vereya/venecianskaya-shtukaturka/) `/vereya/venecianskaya-shtukaturka/`
+    - [Видное](https://expert-deco.ru/vidnoe/) `/vidnoe/`
+      - [Декоративная штукатурка](https://expert-deco.ru/vidnoe/dekorativnaya-shtukaturka/) `/vidnoe/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/vidnoe/venecianskaya-shtukaturka/) `/vidnoe/venecianskaya-shtukaturka/`
+    - [Внуково](https://expert-deco.ru/vnukovo/) `/vnukovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/vnukovo/dekorativnaya-shtukaturka/) `/vnukovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/vnukovo/venecianskaya-shtukaturka/) `/vnukovo/venecianskaya-shtukaturka/`
+    - [Голицыно](https://expert-deco.ru/golitsyno/) `/golitsyno/`
+      - [Декоративная штукатурка](https://expert-deco.ru/golitsyno/dekorativnaya-shtukaturka/) `/golitsyno/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/golitsyno/venecianskaya-shtukaturka/) `/golitsyno/venecianskaya-shtukaturka/`
+    - [Грибки](https://expert-deco.ru/gribki/) `/gribki/`
+      - [Декоративная штукатурка](https://expert-deco.ru/gribki/dekorativnaya-shtukaturka/) `/gribki/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/gribki/venecianskaya-shtukaturka/) `/gribki/venecianskaya-shtukaturka/`
+    - [Дзержинский](https://expert-deco.ru/dzerzhinskiy/) `/dzerzhinskiy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/dzerzhinskiy/dekorativnaya-shtukaturka/) `/dzerzhinskiy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/dzerzhinskiy/venecianskaya-shtukaturka/) `/dzerzhinskiy/venecianskaya-shtukaturka/`
+    - [Дмитров](https://expert-deco.ru/dmitrov/) `/dmitrov/`
+      - [Декоративная штукатурка](https://expert-deco.ru/dmitrov/dekorativnaya-shtukaturka/) `/dmitrov/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/dmitrov/venecianskaya-shtukaturka/) `/dmitrov/venecianskaya-shtukaturka/`
+    - [Долгопрудный](https://expert-deco.ru/dolgoprudnyy/) `/dolgoprudnyy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/dolgoprudnyy/dekorativnaya-shtukaturka/) `/dolgoprudnyy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/dolgoprudnyy/venecianskaya-shtukaturka/) `/dolgoprudnyy/venecianskaya-shtukaturka/`
+    - [Домодедово](https://expert-deco.ru/domodedovo/) `/domodedovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/domodedovo/dekorativnaya-shtukaturka/) `/domodedovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/domodedovo/venecianskaya-shtukaturka/) `/domodedovo/venecianskaya-shtukaturka/`
+    - [Железнодорожный](https://expert-deco.ru/zheleznodorozhnyy/) `/zheleznodorozhnyy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/zheleznodorozhnyy/dekorativnaya-shtukaturka/) `/zheleznodorozhnyy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/zheleznodorozhnyy/venecianskaya-shtukaturka/) `/zheleznodorozhnyy/venecianskaya-shtukaturka/`
+    - [Жуковский](https://expert-deco.ru/zhukovskiy/) `/zhukovskiy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/zhukovskiy/dekorativnaya-shtukaturka/) `/zhukovskiy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/zhukovskiy/venecianskaya-shtukaturka/) `/zhukovskiy/venecianskaya-shtukaturka/`
+    - [Заречье](https://expert-deco.ru/zareche/) `/zareche/`
+      - [Декоративная штукатурка](https://expert-deco.ru/zareche/dekorativnaya-shtukaturka/) `/zareche/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/zareche/venecianskaya-shtukaturka/) `/zareche/venecianskaya-shtukaturka/`
+    - [Звенигород](https://expert-deco.ru/zvenigorod/) `/zvenigorod/`
+      - [Декоративная штукатурка](https://expert-deco.ru/zvenigorod/dekorativnaya-shtukaturka/) `/zvenigorod/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/zvenigorod/venecianskaya-shtukaturka/) `/zvenigorod/venecianskaya-shtukaturka/`
+    - [Зеленоград](https://expert-deco.ru/zelenograd/) `/zelenograd/`
+      - [Декоративная штукатурка](https://expert-deco.ru/zelenograd/dekorativnaya-shtukaturka/) `/zelenograd/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/zelenograd/venecianskaya-shtukaturka/) `/zelenograd/venecianskaya-shtukaturka/`
+    - [Ивантеевка](https://expert-deco.ru/ivanteevka/) `/ivanteevka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/ivanteevka/dekorativnaya-shtukaturka/) `/ivanteevka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/ivanteevka/venecianskaya-shtukaturka/) `/ivanteevka/venecianskaya-shtukaturka/`
+    - [Истра](https://expert-deco.ru/istra/) `/istra/`
+      - [Декоративная штукатурка](https://expert-deco.ru/istra/dekorativnaya-shtukaturka/) `/istra/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/istra/venecianskaya-shtukaturka/) `/istra/venecianskaya-shtukaturka/`
+    - [Климовск](https://expert-deco.ru/klimovsk/) `/klimovsk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/klimovsk/dekorativnaya-shtukaturka/) `/klimovsk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/klimovsk/venecianskaya-shtukaturka/) `/klimovsk/venecianskaya-shtukaturka/`
+    - [Коммунарка](https://expert-deco.ru/kommunarka/) `/kommunarka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/kommunarka/dekorativnaya-shtukaturka/) `/kommunarka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/kommunarka/venecianskaya-shtukaturka/) `/kommunarka/venecianskaya-shtukaturka/`
+    - [Королев](https://expert-deco.ru/korolev/) `/korolev/`
+      - [Декоративная штукатурка](https://expert-deco.ru/korolev/dekorativnaya-shtukaturka/) `/korolev/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/korolev/venecianskaya-shtukaturka/) `/korolev/venecianskaya-shtukaturka/`
+    - [Котельники](https://expert-deco.ru/kotelniki/) `/kotelniki/`
+      - [Декоративная штукатурка](https://expert-deco.ru/kotelniki/dekorativnaya-shtukaturka/) `/kotelniki/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/kotelniki/venecianskaya-shtukaturka/) `/kotelniki/venecianskaya-shtukaturka/`
+    - [Красково](https://expert-deco.ru/kraskovo/) `/kraskovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/kraskovo/dekorativnaya-shtukaturka/) `/kraskovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/kraskovo/venecianskaya-shtukaturka/) `/kraskovo/venecianskaya-shtukaturka/`
+    - [Красноармейск](https://expert-deco.ru/krasnoarmeysk/) `/krasnoarmeysk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/krasnoarmeysk/dekorativnaya-shtukaturka/) `/krasnoarmeysk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/krasnoarmeysk/venecianskaya-shtukaturka/) `/krasnoarmeysk/venecianskaya-shtukaturka/`
+    - [Красногорск](https://expert-deco.ru/krasnogorsk/) `/krasnogorsk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/krasnogorsk/dekorativnaya-shtukaturka/) `/krasnogorsk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/krasnogorsk/venecianskaya-shtukaturka/) `/krasnogorsk/venecianskaya-shtukaturka/`
+    - [Краснознаменск](https://expert-deco.ru/krasnoznamensk/) `/krasnoznamensk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/krasnoznamensk/dekorativnaya-shtukaturka/) `/krasnoznamensk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/krasnoznamensk/venecianskaya-shtukaturka/) `/krasnoznamensk/venecianskaya-shtukaturka/`
+    - [Крекшино](https://expert-deco.ru/krekshino/) `/krekshino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/krekshino/dekorativnaya-shtukaturka/) `/krekshino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/krekshino/venecianskaya-shtukaturka/) `/krekshino/venecianskaya-shtukaturka/`
+    - [Кубинка](https://expert-deco.ru/kubinka/) `/kubinka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/kubinka/dekorativnaya-shtukaturka/) `/kubinka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/kubinka/venecianskaya-shtukaturka/) `/kubinka/venecianskaya-shtukaturka/`
+    - [Купавна](https://expert-deco.ru/kupavna/) `/kupavna/`
+      - [Декоративная штукатурка](https://expert-deco.ru/kupavna/dekorativnaya-shtukaturka/) `/kupavna/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/kupavna/venecianskaya-shtukaturka/) `/kupavna/venecianskaya-shtukaturka/`
+    - [Лобня](https://expert-deco.ru/lobnya/) `/lobnya/`
+      - [Декоративная штукатурка](https://expert-deco.ru/lobnya/dekorativnaya-shtukaturka/) `/lobnya/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/lobnya/venecianskaya-shtukaturka/) `/lobnya/venecianskaya-shtukaturka/`
+    - [Лосино-Петровский](https://expert-deco.ru/losino-petrovskiy/) `/losino-petrovskiy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/losino-petrovskiy/dekorativnaya-shtukaturka/) `/losino-petrovskiy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/losino-petrovskiy/venecianskaya-shtukaturka/) `/losino-petrovskiy/venecianskaya-shtukaturka/`
+    - [Лыткарино](https://expert-deco.ru/lytkarino/) `/lytkarino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/lytkarino/dekorativnaya-shtukaturka/) `/lytkarino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/lytkarino/venecianskaya-shtukaturka/) `/lytkarino/venecianskaya-shtukaturka/`
+    - [Люберцы](https://expert-deco.ru/lyubertsy/) `/lyubertsy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/lyubertsy/dekorativnaya-shtukaturka/) `/lyubertsy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/lyubertsy/venecianskaya-shtukaturka/) `/lyubertsy/venecianskaya-shtukaturka/`
+    - [Малаховка](https://expert-deco.ru/malahovka/) `/malahovka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/malahovka/dekorativnaya-shtukaturka/) `/malahovka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/malahovka/venecianskaya-shtukaturka/) `/malahovka/venecianskaya-shtukaturka/`
+    - [Митино](https://expert-deco.ru/mitino/) `/mitino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/mitino/dekorativnaya-shtukaturka/) `/mitino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/mitino/venecianskaya-shtukaturka/) `/mitino/venecianskaya-shtukaturka/`
+    - [Московский](https://expert-deco.ru/moskovskiy/) `/moskovskiy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/moskovskiy/dekorativnaya-shtukaturka/) `/moskovskiy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/moskovskiy/venecianskaya-shtukaturka/) `/moskovskiy/venecianskaya-shtukaturka/`
+    - [Мытищи](https://expert-deco.ru/mytischi/) `/mytischi/`
+      - [Декоративная штукатурка](https://expert-deco.ru/mytischi/dekorativnaya-shtukaturka/) `/mytischi/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/mytischi/venecianskaya-shtukaturka/) `/mytischi/venecianskaya-shtukaturka/`
+    - [Наро-Фоминск](https://expert-deco.ru/naro-fominsk/) `/naro-fominsk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/naro-fominsk/dekorativnaya-shtukaturka/) `/naro-fominsk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/naro-fominsk/venecianskaya-shtukaturka/) `/naro-fominsk/venecianskaya-shtukaturka/`
+    - [Нахабино](https://expert-deco.ru/nahabino/) `/nahabino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/nahabino/dekorativnaya-shtukaturka/) `/nahabino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/nahabino/venecianskaya-shtukaturka/) `/nahabino/venecianskaya-shtukaturka/`
+    - [Некрасовка](https://expert-deco.ru/nekrasovka/) `/nekrasovka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/nekrasovka/dekorativnaya-shtukaturka/) `/nekrasovka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/nekrasovka/venecianskaya-shtukaturka/) `/nekrasovka/venecianskaya-shtukaturka/`
+    - [Николина гора](https://expert-deco.ru/nikolina-gora/) `/nikolina-gora/`
+      - [Декоративная штукатурка](https://expert-deco.ru/nikolina-gora/dekorativnaya-shtukaturka/) `/nikolina-gora/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/nikolina-gora/venecianskaya-shtukaturka/) `/nikolina-gora/venecianskaya-shtukaturka/`
+    - [Ново-Переделкино](https://expert-deco.ru/novo-peredelkino/) `/novo-peredelkino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/novo-peredelkino/dekorativnaya-shtukaturka/) `/novo-peredelkino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/novo-peredelkino/venecianskaya-shtukaturka/) `/novo-peredelkino/venecianskaya-shtukaturka/`
+    - [Ногинск](https://expert-deco.ru/noginsk/) `/noginsk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/noginsk/dekorativnaya-shtukaturka/) `/noginsk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/noginsk/venecianskaya-shtukaturka/) `/noginsk/venecianskaya-shtukaturka/`
+    - [Одинцово](https://expert-deco.ru/odintsovo/) `/odintsovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/odintsovo/dekorativnaya-shtukaturka/) `/odintsovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/odintsovo/venecianskaya-shtukaturka/) `/odintsovo/venecianskaya-shtukaturka/`
+    - [Островцы](https://expert-deco.ru/ostrovtsy/) `/ostrovtsy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/ostrovtsy/dekorativnaya-shtukaturka/) `/ostrovtsy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/ostrovtsy/venecianskaya-shtukaturka/) `/ostrovtsy/venecianskaya-shtukaturka/`
+    - [Павловская Слобода](https://expert-deco.ru/pavlovskaya-sloboda/) `/pavlovskaya-sloboda/`
+      - [Декоративная штукатурка](https://expert-deco.ru/pavlovskaya-sloboda/dekorativnaya-shtukaturka/) `/pavlovskaya-sloboda/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/pavlovskaya-sloboda/venecianskaya-shtukaturka/) `/pavlovskaya-sloboda/venecianskaya-shtukaturka/`
+    - [Павловский Посад](https://expert-deco.ru/pavlovskiy-posad/) `/pavlovskiy-posad/`
+      - [Декоративная штукатурка](https://expert-deco.ru/pavlovskiy-posad/dekorativnaya-shtukaturka/) `/pavlovskiy-posad/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/pavlovskiy-posad/venecianskaya-shtukaturka/) `/pavlovskiy-posad/venecianskaya-shtukaturka/`
+    - [Переделкино](https://expert-deco.ru/peredelkino/) `/peredelkino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/peredelkino/dekorativnaya-shtukaturka/) `/peredelkino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/peredelkino/venecianskaya-shtukaturka/) `/peredelkino/venecianskaya-shtukaturka/`
+    - [Пирогово](https://expert-deco.ru/pirogovo/) `/pirogovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/pirogovo/dekorativnaya-shtukaturka/) `/pirogovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/pirogovo/venecianskaya-shtukaturka/) `/pirogovo/venecianskaya-shtukaturka/`
+    - [Поварово](https://expert-deco.ru/povarovo/) `/povarovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/povarovo/dekorativnaya-shtukaturka/) `/povarovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/povarovo/venecianskaya-shtukaturka/) `/povarovo/venecianskaya-shtukaturka/`
+    - [Подольск](https://expert-deco.ru/podolsk/) `/podolsk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/podolsk/dekorativnaya-shtukaturka/) `/podolsk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/podolsk/venecianskaya-shtukaturka/) `/podolsk/venecianskaya-shtukaturka/`
+    - [Пушкино](https://expert-deco.ru/pushkino/) `/pushkino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/pushkino/dekorativnaya-shtukaturka/) `/pushkino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/pushkino/venecianskaya-shtukaturka/) `/pushkino/venecianskaya-shtukaturka/`
+    - [Раменское](https://expert-deco.ru/ramenskoe/) `/ramenskoe/`
+      - [Декоративная штукатурка](https://expert-deco.ru/ramenskoe/dekorativnaya-shtukaturka/) `/ramenskoe/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/ramenskoe/venecianskaya-shtukaturka/) `/ramenskoe/venecianskaya-shtukaturka/`
+    - [Реутов](https://expert-deco.ru/reutov/) `/reutov/`
+      - [Декоративная штукатурка](https://expert-deco.ru/reutov/dekorativnaya-shtukaturka/) `/reutov/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/reutov/venecianskaya-shtukaturka/) `/reutov/venecianskaya-shtukaturka/`
+    - [Родники](https://expert-deco.ru/rodniki/) `/rodniki/`
+      - [Декоративная штукатурка](https://expert-deco.ru/rodniki/dekorativnaya-shtukaturka/) `/rodniki/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/rodniki/venecianskaya-shtukaturka/) `/rodniki/venecianskaya-shtukaturka/`
+    - [Селятино](https://expert-deco.ru/selyatino/) `/selyatino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/selyatino/dekorativnaya-shtukaturka/) `/selyatino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/selyatino/venecianskaya-shtukaturka/) `/selyatino/venecianskaya-shtukaturka/`
+    - [Сергиев Посад](https://expert-deco.ru/sergiev-posad/) `/sergiev-posad/`
+      - [Декоративная штукатурка](https://expert-deco.ru/sergiev-posad/dekorativnaya-shtukaturka/) `/sergiev-posad/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/sergiev-posad/venecianskaya-shtukaturka/) `/sergiev-posad/venecianskaya-shtukaturka/`
+    - [Сколково](https://expert-deco.ru/skolkovo/) `/skolkovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/skolkovo/dekorativnaya-shtukaturka/) `/skolkovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/skolkovo/venecianskaya-shtukaturka/) `/skolkovo/venecianskaya-shtukaturka/`
+    - [Солнечногорск](https://expert-deco.ru/solnechnogorsk/) `/solnechnogorsk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/solnechnogorsk/dekorativnaya-shtukaturka/) `/solnechnogorsk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/solnechnogorsk/venecianskaya-shtukaturka/) `/solnechnogorsk/venecianskaya-shtukaturka/`
+    - [Сосны](https://expert-deco.ru/sosny/) `/sosny/`
+      - [Декоративная штукатурка](https://expert-deco.ru/sosny/dekorativnaya-shtukaturka/) `/sosny/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/sosny/venecianskaya-shtukaturka/) `/sosny/venecianskaya-shtukaturka/`
+    - [Старая Купавна](https://expert-deco.ru/staraya-kupavna/) `/staraya-kupavna/`
+      - [Декоративная штукатурка](https://expert-deco.ru/staraya-kupavna/dekorativnaya-shtukaturka/) `/staraya-kupavna/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/staraya-kupavna/venecianskaya-shtukaturka/) `/staraya-kupavna/venecianskaya-shtukaturka/`
+    - [Сходня](https://expert-deco.ru/shodnya/) `/shodnya/`
+      - [Декоративная штукатурка](https://expert-deco.ru/shodnya/dekorativnaya-shtukaturka/) `/shodnya/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/shodnya/venecianskaya-shtukaturka/) `/shodnya/venecianskaya-shtukaturka/`
+    - [Толстопальцево](https://expert-deco.ru/tolstopaltsevo/) `/tolstopaltsevo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/tolstopaltsevo/dekorativnaya-shtukaturka/) `/tolstopaltsevo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/tolstopaltsevo/venecianskaya-shtukaturka/) `/tolstopaltsevo/venecianskaya-shtukaturka/`
+    - [Томилино](https://expert-deco.ru/tomilino/) `/tomilino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/tomilino/dekorativnaya-shtukaturka/) `/tomilino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/tomilino/venecianskaya-shtukaturka/) `/tomilino/venecianskaya-shtukaturka/`
+    - [Троицк](https://expert-deco.ru/troitsk/) `/troitsk/`
+      - [Декоративная штукатурка](https://expert-deco.ru/troitsk/dekorativnaya-shtukaturka/) `/troitsk/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/troitsk/venecianskaya-shtukaturka/) `/troitsk/venecianskaya-shtukaturka/`
+    - [Фрязино](https://expert-deco.ru/fryazino/) `/fryazino/`
+      - [Декоративная штукатурка](https://expert-deco.ru/fryazino/dekorativnaya-shtukaturka/) `/fryazino/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/fryazino/venecianskaya-shtukaturka/) `/fryazino/venecianskaya-shtukaturka/`
+    - [Химки](https://expert-deco.ru/himki/) `/himki/`
+      - [Декоративная штукатурка](https://expert-deco.ru/himki/dekorativnaya-shtukaturka/) `/himki/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/himki/venecianskaya-shtukaturka/) `/himki/venecianskaya-shtukaturka/`
+    - [Хлебниково](https://expert-deco.ru/hlebnikovo/) `/hlebnikovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/hlebnikovo/dekorativnaya-shtukaturka/) `/hlebnikovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/hlebnikovo/venecianskaya-shtukaturka/) `/hlebnikovo/venecianskaya-shtukaturka/`
+    - [Хотьково](https://expert-deco.ru/hotkovo/) `/hotkovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/hotkovo/dekorativnaya-shtukaturka/) `/hotkovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/hotkovo/venecianskaya-shtukaturka/) `/hotkovo/venecianskaya-shtukaturka/`
+    - [Черноголовка](https://expert-deco.ru/chernogolovka/) `/chernogolovka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/chernogolovka/dekorativnaya-shtukaturka/) `/chernogolovka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/chernogolovka/venecianskaya-shtukaturka/) `/chernogolovka/venecianskaya-shtukaturka/`
+    - [Чехов](https://expert-deco.ru/chehov/) `/chehov/`
+      - [Декоративная штукатурка](https://expert-deco.ru/chehov/dekorativnaya-shtukaturka/) `/chehov/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/chehov/venecianskaya-shtukaturka/) `/chehov/venecianskaya-shtukaturka/`
+    - [Шереметьево](https://expert-deco.ru/sheremetevo/) `/sheremetevo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/sheremetevo/dekorativnaya-shtukaturka/) `/sheremetevo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/sheremetevo/venecianskaya-shtukaturka/) `/sheremetevo/venecianskaya-shtukaturka/`
+    - [Щелково](https://expert-deco.ru/schelkovo/) `/schelkovo/`
+      - [Декоративная штукатурка](https://expert-deco.ru/schelkovo/dekorativnaya-shtukaturka/) `/schelkovo/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/schelkovo/venecianskaya-shtukaturka/) `/schelkovo/venecianskaya-shtukaturka/`
+    - [Щербинка](https://expert-deco.ru/scherbinka/) `/scherbinka/`
+      - [Декоративная штукатурка](https://expert-deco.ru/scherbinka/dekorativnaya-shtukaturka/) `/scherbinka/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/scherbinka/venecianskaya-shtukaturka/) `/scherbinka/venecianskaya-shtukaturka/`
+    - [Электросталь](https://expert-deco.ru/elektrostal/) `/elektrostal/`
+      - [Декоративная штукатурка](https://expert-deco.ru/elektrostal/dekorativnaya-shtukaturka/) `/elektrostal/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/elektrostal/venecianskaya-shtukaturka/) `/elektrostal/venecianskaya-shtukaturka/`
+    - [Электроугли](https://expert-deco.ru/elektrougli/) `/elektrougli/`
+      - [Декоративная штукатурка](https://expert-deco.ru/elektrougli/dekorativnaya-shtukaturka/) `/elektrougli/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/elektrougli/venecianskaya-shtukaturka/) `/elektrougli/venecianskaya-shtukaturka/`
+    - [Юбилейный](https://expert-deco.ru/yubileynyy/) `/yubileynyy/`
+      - [Декоративная штукатурка](https://expert-deco.ru/yubileynyy/dekorativnaya-shtukaturka/) `/yubileynyy/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/yubileynyy/venecianskaya-shtukaturka/) `/yubileynyy/venecianskaya-shtukaturka/`
+    - [Яхрома](https://expert-deco.ru/yahroma/) `/yahroma/`
+      - [Декоративная штукатурка](https://expert-deco.ru/yahroma/dekorativnaya-shtukaturka/) `/yahroma/dekorativnaya-shtukaturka/`
+      - [Венецианская штукатурка](https://expert-deco.ru/yahroma/venecianskaya-shtukaturka/) `/yahroma/venecianskaya-shtukaturka/`
