@@ -1,6 +1,6 @@
 # Страницы городов expert-deco.ru
 
-Все 286 страниц. У десяти образцов есть копии на 29 декабря 2026 года, формы, счётчики и чат в них отключены. Остальные ссылки ведут на сайт. На схеме у каждой страницы есть кнопка «Открыть структуру»: Title, H1, Description и блоки.
+Все 286 страниц. У десяти образцов есть копии на 29 декабря 2026 года, формы, счётчики и чат в них отключены. У Люберец и Дедовска рядом стоит ссылка на новую страницу. Остальные ссылки ведут на сайт. На схеме у каждой страницы есть кнопка «Открыть структуру»: Title, H1, Description и блоки.
 
 [Схема вложенности](https://takedown-desing.github.io/expert-deco-prototype/)
 
@@ -43,9 +43,12 @@
       - [Микроцемент](https://takedown-desing.github.io/expert-deco-prototype/spb/mikrotsement/) `/spb/mikrotsement/` (копия)
       - [Прайс-лист на нанесение](https://takedown-desing.github.io/expert-deco-prototype/spb/prays-list-nanesenie/) `/spb/prays-list-nanesenie/` (копия)
   - Подмосковье (страницы региона нет)
-    - [Дедовск](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/) `/dedovsk/` (копия)
-      - [Декоративная штукатурка](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/dekorativnaya-shtukaturka/) `/dedovsk/dekorativnaya-shtukaturka/` (копия)
-      - [Венецианская штукатурка](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/venecianskaya-shtukaturka/) `/dedovsk/venecianskaya-shtukaturka/` (копия)
+    - [Дедовск](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/) `/dedovsk/` (копия) → [новая страница](https://takedown-desing.github.io/expert-deco-prototype/new/dedovsk/)
+      - [Декоративная штукатурка](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/dekorativnaya-shtukaturka/) `/dedovsk/dekorativnaya-shtukaturka/` (копия) → [новая страница](https://takedown-desing.github.io/expert-deco-prototype/new/dedovsk/dekorativnaya-shtukaturka/)
+      - [Венецианская штукатурка](https://takedown-desing.github.io/expert-deco-prototype/dedovsk/venecianskaya-shtukaturka/) `/dedovsk/venecianskaya-shtukaturka/` (копия) → [новая страница](https://takedown-desing.github.io/expert-deco-prototype/new/dedovsk/venecianskaya-shtukaturka/)
+    - [Люберцы](https://expert-deco.ru/lyubertsy/) `/lyubertsy/` → [новая страница](https://takedown-desing.github.io/expert-deco-prototype/new/lyubertsy/)
+      - [Декоративная штукатурка](https://expert-deco.ru/lyubertsy/dekorativnaya-shtukaturka/) `/lyubertsy/dekorativnaya-shtukaturka/` → [новая страница](https://takedown-desing.github.io/expert-deco-prototype/new/lyubertsy/dekorativnaya-shtukaturka/)
+      - [Венецианская штукатурка](https://expert-deco.ru/lyubertsy/venecianskaya-shtukaturka/) `/lyubertsy/venecianskaya-shtukaturka/` → [новая страница](https://takedown-desing.github.io/expert-deco-prototype/new/lyubertsy/venecianskaya-shtukaturka/)
     - [Апрелевка](https://expert-deco.ru/aprelevka/) `/aprelevka/`
       - [Декоративная штукатурка](https://expert-deco.ru/aprelevka/dekorativnaya-shtukaturka/) `/aprelevka/dekorativnaya-shtukaturka/`
       - [Венецианская штукатурка](https://expert-deco.ru/aprelevka/venecianskaya-shtukaturka/) `/aprelevka/venecianskaya-shtukaturka/`
@@ -154,9 +157,6 @@
     - [Лыткарино](https://expert-deco.ru/lytkarino/) `/lytkarino/`
       - [Декоративная штукатурка](https://expert-deco.ru/lytkarino/dekorativnaya-shtukaturka/) `/lytkarino/dekorativnaya-shtukaturka/`
       - [Венецианская штукатурка](https://expert-deco.ru/lytkarino/venecianskaya-shtukaturka/) `/lytkarino/venecianskaya-shtukaturka/`
-    - [Люберцы](https://expert-deco.ru/lyubertsy/) `/lyubertsy/`
-      - [Декоративная штукатурка](https://expert-deco.ru/lyubertsy/dekorativnaya-shtukaturka/) `/lyubertsy/dekorativnaya-shtukaturka/`
-      - [Венецианская штукатурка](https://expert-deco.ru/lyubertsy/venecianskaya-shtukaturka/) `/lyubertsy/venecianskaya-shtukaturka/`
     - [Малаховка](https://expert-deco.ru/malahovka/) `/malahovka/`
       - [Декоративная штукатурка](https://expert-deco.ru/malahovka/dekorativnaya-shtukaturka/) `/malahovka/dekorativnaya-shtukaturka/`
       - [Венецианская штукатурка](https://expert-deco.ru/malahovka/venecianskaya-shtukaturka/) `/malahovka/venecianskaya-shtukaturka/`
